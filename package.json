@@ -1,0 +1,18 @@
+{
+  "name": "core-redux-tkt",
+  "version": "1.0.0",
+  "description": "Fundamentals of Redux-Toolkit.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [
+    "Redux",
+    "Toolkit"
+  ],
+  "author": "Engr. Julfikar",
+  "license": "ISC",
+  "dependencies": {
+    "@reduxjs/toolkit": "^2.11.2"
+  }
+}
