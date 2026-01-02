@@ -1,5 +1,7 @@
 const createSlice = require("@reduxjs/toolkit").createSlice;
 
+const {cakeActions} = require("../cake/cakeSlice");
+
 const initialState = {
     numOfIceCreams: 20
 };
@@ -15,6 +17,11 @@ const icecreamSlice = createSlice({
             state.numOfIceCreams += action.payload
         },
     },
+    extraReducers:(builder) => {
+        builder.addCase(cakeActions.ordered, (state, action) => {
+            state.numOfIceCreams--
+        })
+    }
 });
 
 module.exports = icecreamSlice.reducer;
