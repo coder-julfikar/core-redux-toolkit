@@ -19,5 +19,5 @@ const cakeSlice = createSlice({
     },
 });
 
-module.exports = cakeSlice.reducer;
-module.exports.cakeActions = cakeSlice.actions;
+module.exports = cakeSlice.reducer; // default export
+module.exports.cakeActions = cakeSlice.actions; // named export

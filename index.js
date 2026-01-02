@@ -1,16 +1,19 @@
 const store = require("./app/store");
 const cakeActions = require("./feature/cake/cakeSlice").cakeActions;
 const icecreamActions = require("./feature/icecream/icecreamSlice").icecreamActions;
+const fetchUsers = require("./feature/user/userSlice").fetchUsers;
 
 console.log('---Initial State---', store.getState());
 const unsubscribe = store.subscribe(()=> {console.log('Updated state => ', store.getState());});
-store.dispatch(cakeActions.ordered());
-store.dispatch(cakeActions.ordered());
-store.dispatch(cakeActions.ordered());
-store.dispatch(cakeActions.restocked(4));
-store.dispatch(icecreamActions.ordered());
-store.dispatch(icecreamActions.ordered());
-store.dispatch(icecreamActions.ordered());
-store.dispatch(icecreamActions.restocked(4));
+// store.dispatch(cakeActions.ordered());
+// store.dispatch(cakeActions.ordered());
+// store.dispatch(cakeActions.ordered());
+// store.dispatch(cakeActions.restocked(4));
+// store.dispatch(icecreamActions.ordered());
+// store.dispatch(icecreamActions.ordered());
+// store.dispatch(icecreamActions.ordered());
+// store.dispatch(icecreamActions.restocked(4));
 
-unsubscribe();
+store.dispatch(fetchUsers());
+
+// unsubscribe();
